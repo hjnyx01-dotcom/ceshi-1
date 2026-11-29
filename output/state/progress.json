@@ -1,15 +1,15 @@
 {
   "round": 1,
-  "cursor": 33812000,
+  "cursor": 34924000,
   "stats": {
-    "open": 1113,
-    "in_range": 808,
+    "open": 1123,
+    "in_range": 818,
     "verified": 0
   },
   "fingerprint": "2dbe7bc52e4e64adf0e6d32f45579c5a173d5c50",
   "total": 37342720,
   "round_started": "2026-11-24 06:42:10",
-  "updated": "2026-11-29 22:48:05",
+  "updated": "2026-11-29 23:18:22",
   "done_ports": [
     443,
     80,
